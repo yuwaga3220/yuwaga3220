@@ -20,7 +20,7 @@ end
 
 ## 🔗 Links
 
-- [My Page](https://mypage-1l4.pages.dev/)
+- [Blog](https://qiita.com/youwuzhangze)
 
 ---
 
